@@ -9,7 +9,7 @@ The resource returned by the server uses "application/json-home" media type.
     "api":{
         "title":"Checklist Template API",
         "links":{
-            "describedBy":"https://github.com/isel-leic-daw/1718-2-LI61D-G4/wiki"
+            "describedBy":"https://github.com/hugorocha23/WebAppsDevelopment/wiki"
         }
     },
     "resources":{
@@ -179,8 +179,8 @@ Example: HTTP method POST on route "/checklist"
 
 ## Vocabulary
 
-[Checklist Vocabulary](https://github.com/isel-leic-daw/1718-2-LI61D-G4/wiki/Checklist-Vocabulary)
+[Checklist Vocabulary](https://github.com/hugorocha23/WebAppsDevelopment/wiki/Checklist-Vocabulary)
 
-[Checklist Template Vocabulary](https://github.com/isel-leic-daw/1718-2-LI61D-G4/wiki/Checklist-Template-Vocabulary)
+[Checklist Template Vocabulary](https://github.com/hugorocha23/WebAppsDevelopment/wiki/Checklist-Template-Vocabulary)
 
-[Checklist and Template Item Vocabulary](https://github.com/isel-leic-daw/1718-2-LI61D-G4/wiki/Checklist-and-Template-Item-Vocabulary)
+[Checklist and Template Item Vocabulary](https://github.com/hugorocha23/WebAppsDevelopment/wiki/Checklist-and-Template-Item-Vocabulary)
